@@ -30,7 +30,7 @@ step 10 "get ring"
 out god "You get a fireproof ring.\n\r\n\r<100hp 30000m 100mv> \xff\xf9"
 rng 51964 b60256bc
 step 11 "cast identify ring"
-out god "Object 'ring fireproof' is type jewelry, extra flags none.\n\rWeight is 0, value is 10, level is 1.\n\rAffects strength by 1.\n\rAdds immunity to fire.\n\n\r<100hp 29988m 100mv> \xff\xf9"
+out god "Object 'ring fireproof' is type jewelry, extra flags none.\n\rWeight is 0, value is 10, level is 1.\n\rAffects strength by 1.\n\rAdds immunity to fire.\n\r\n\r<100hp 29988m 100mv> \xff\xf9"
 rng 51965 542a0729
 step 12 "@pulse 24"
 rng 51965 542a0729
@@ -45,7 +45,7 @@ rng 51968 b7a8be27
 step 16 "@pulse 24"
 rng 51968 b7a8be27
 step 17 "cast identify shield"
-out god "Object 'shield fireproof' is type armor, extra flags magic.\n\rWeight is 0, value is 10, level is 2.\n\rArmor class is 1 pierce, 1 bash, 1 slash, and 0 vs. magic.\n\rAffects armor class by -1.\n\rAffects strength by 1.\n\rAdds immunity to fire.\n\n\r<100hp 29876m 100mv> \xff\xf9"
+out god "Object 'shield fireproof' is type armor, extra flags magic.\n\rWeight is 0, value is 10, level is 2.\n\rArmor class is 1 pierce, 1 bash, 1 slash, and 0 vs. magic.\n\rAffects armor class by -1.\n\rAffects strength by 1.\n\rAdds immunity to fire.\n\r\n\r<100hp 29876m 100mv> \xff\xf9"
 rng 51969 8619d420
 step 18 "@pulse 24"
 rng 51969 8619d420
