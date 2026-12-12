@@ -385,6 +385,7 @@ void do_smote(CHAR_DATA *ch, char *argument )
         temp[strlen(argument) - strlen(letter)] = '\0';
         last[0] = '\0';
         name = vch->name;
+        matches = 0;	/* each player's name is matched afresh */
  
         for (; *letter != '\0'; letter++)
         {
@@ -426,6 +427,7 @@ void do_smote(CHAR_DATA *ch, char *argument )
             last[0] = '\0';
             name = vch->name;
         }
+        strcat(temp,last);	/* a name cut short by the end of the text */
  
 	send_to_char(temp,vch);
 	send_to_char("\n\r",vch);
