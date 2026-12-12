@@ -1,0 +1,30 @@
+#AREA
+immune.are~
+Immunity~
+{ 1  5} test  Immunity~
+30000 30099
+
+#OBJECTS
+#30000
+ring fireproof~
+a fireproof ring~
+A fireproof ring lies here.~
+gold~
+jewelry 0 AB
+0 0 0 0 0
+1 1 10 P
+F
+I 1 1 H
+#30001
+shield fireproof~
+a fireproof shield~
+A fireproof shield lies here.~
+iron~
+armor 0 AJ
+1 1 1 0 0
+1 1 10 P
+F
+I 1 1 H
+#0
+
+#$

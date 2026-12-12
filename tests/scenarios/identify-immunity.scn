@@ -1,0 +1,25 @@
+# identify's "Adds immunity to fire." ended in a bare \n, where the lines around it end in \n\r (#112; #78 had
+# fixed the others). No stock object has an immunity affect, so an area of one ring is loaded after the stock ones
+# (tests/files/immune.are, with tests/files/area-immune.lst): strength +1, immune to fire. Smokegod (60) picks it
+# up and identifies it: the line from its prototype's affects. Then a shield with the same affect, enchanted, so
+# its affects are copied onto the object and identify shows them from the object's own: the other line.
+@place immune.are immune.are
+@place area-immune.lst area.lst
+@connect god
+Smokegod
+smoke123
+@return
+@return
+set skill smokegod all 100
+set char smokegod mana 30000
+restore smokegod
+@obj 30000 3001
+get ring
+cast identify ring
+@pulse 24
+@obj 30001 3001
+get shield
+cast 'enchant armor' shield
+@pulse 24
+cast identify shield
+@pulse 24
