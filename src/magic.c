@@ -3389,7 +3389,7 @@ void spell_identify( int sn, int level, CHAR_DATA *ch, void *vo,int target )
                             extra_bit_name(paf->bitvector));
                         break;
                     case TO_IMMUNE:
-                        sprintf(buf,"Adds immunity to %s.\n",
+                        sprintf(buf,"Adds immunity to %s.\n\r",
                             imm_bit_name(paf->bitvector));
                         break;
                     case TO_RESIST:
@@ -3439,7 +3439,7 @@ void spell_identify( int sn, int level, CHAR_DATA *ch, void *vo,int target )
 			    weapon_bit_name(paf->bitvector));
 			break;
                     case TO_IMMUNE:
-                        sprintf(buf,"Adds immunity to %s.\n",
+                        sprintf(buf,"Adds immunity to %s.\n\r",
                             imm_bit_name(paf->bitvector));
                         break;
                     case TO_RESIST:
