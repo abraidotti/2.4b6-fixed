@@ -7,7 +7,7 @@ top of it, one commit per bug, so anyone starting a ROM-based MUD can see each c
 This isn't ROM, and it isn't released by ROM's authors. ROM's licence lets anyone release derivatives of ROM 2.4,
 labelled as such, with all of its credits; only Russ Taylor releases ROM itself (see [Licence](#licence)).
 
-**Status:** [`v1.0`](https://github.com/abraidotti/2.4b6-fixed/releases/tag/v1.0) fixes every stock bug in
+**Status:** [`v1.1`](https://github.com/abraidotti/2.4b6-fixed/releases/tag/v1.1) fixes every stock bug in
 [the triage](triage/README.md), and a few more found along the way. It builds on current compilers (see
 [Building](#building)), and [FIXES.md](FIXES.md) lists every change made since the stock release, one commit each.
 
